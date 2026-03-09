@@ -1,0 +1,102 @@
+.xff-app {
+  --xff-bg: #f5fbff;
+  --xff-card: #ffffff;
+  --xff-border: #d8e9f6;
+  --xff-text: #16324a;
+  --xff-muted: #5d7488;
+  --xff-primary: #0d8dbc;
+  --xff-primary-soft: #e1f5fc;
+  --xff-good: #149e6e;
+  --xff-fair: #d18800;
+  --xff-poor: #bf3d3d;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--xff-text);
+  background: var(--xff-bg);
+  border: 1px solid var(--xff-border);
+  border-radius: 16px;
+  padding: 1rem;
+  line-height: 1.4;
+}
+
+.xff-row { display: grid; gap: 0.75rem; }
+.xff-row-2 { grid-template-columns: 1fr; }
+
+.xff-card {
+  background: var(--xff-card);
+  border: 1px solid var(--xff-border);
+  border-radius: 14px;
+  padding: 0.9rem;
+  box-shadow: 0 2px 8px rgba(22, 50, 74, 0.04);
+}
+
+.xff-heading {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.xff-controls { display: grid; gap: 0.5rem; }
+.xff-input, .xff-btn, .xff-select {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--xff-border);
+  padding: 0.55rem 0.75rem;
+  font-size: 0.95rem;
+}
+.xff-btn {
+  background: var(--xff-primary);
+  color: #fff;
+  font-weight: 600;
+  border-color: var(--xff-primary);
+  cursor: pointer;
+}
+.xff-btn-secondary {
+  background: #fff;
+  color: var(--xff-primary);
+}
+.xff-btn:disabled { opacity: .6; cursor: not-allowed; }
+
+.xff-score {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+}
+.xff-score-value { font-size: 2rem; font-weight: 800; }
+.xff-badge {
+  padding: .2rem .55rem;
+  border-radius: 99px;
+  font-size: .78rem;
+  font-weight: 700;
+}
+.xff-badge-excellent, .xff-badge-good { background: #e2f7ef; color: var(--xff-good); }
+.xff-badge-fair { background: #fff3dc; color: var(--xff-fair); }
+.xff-badge-poor { background: #fde8e8; color: var(--xff-poor); }
+
+.xff-list { margin: 0; padding-left: 1rem; }
+.xff-list li { margin: 0.2rem 0; }
+.xff-muted { color: var(--xff-muted); }
+.xff-error {
+  margin-top: .5rem;
+  color: #9f1d1d;
+  background: #fff1f1;
+  border: 1px solid #f8d1d1;
+  border-radius: 8px;
+  padding: .45rem .6rem;
+}
+
+.xff-calendar { display: grid; gap: .5rem; }
+.xff-day {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid var(--xff-border);
+  border-radius: 10px;
+  padding: .45rem .6rem;
+  background: #fafdff;
+}
+
+@media (min-width: 760px) {
+  .xff-app { padding: 1.25rem; }
+  .xff-row-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
